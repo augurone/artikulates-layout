@@ -17,9 +17,9 @@
     "Contentful",
     "Sanity",
     "CMS",
-    "WebComponents"
+    "Component Agnostic"
   ],
-  "author": "Artikulates Publishing <augur@artikulates.com>",
+  "author": "artikulates <designs@fridaze.com>",
   "contributors": [
     {
       "name": "Chad Augur",
