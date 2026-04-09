@@ -1,0 +1,9 @@
+{
+    "spaceId": "",
+    "environmentId": "master",
+    "managementToken": "",
+    "skipContentModel": "false",
+    "skipEditorInterfaces": "false",
+    "skipRoles": "true",
+    "skipTags": "false"
+}

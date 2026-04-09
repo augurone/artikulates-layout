@@ -1,0 +1,46 @@
+{
+  "name": "artikulates-layout",
+  "version": "1.0.3",
+  "description": "Transforms layout data models from multiple backends (Contentful, Sanity, etc.) into Tailwind CSS utility classes.",
+  "exports": {
+    ".": "./index.js"
+  },
+  "bin": {
+    "artikulates-layout": "index.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": [
+    "Layout",
+    "TailwindCSS",
+    "Contentful",
+    "Sanity",
+    "CMS",
+    "WebComponents"
+  ],
+  "author": "Artikulates Publishing <augur@artikulates.com>",
+  "contributors": [
+    {
+      "name": "Chad Augur",
+      "email": "https://github.com/augurone"
+    }
+  ],
+  "homepage": "https://github.com/augurone/artikulates-layout#readme",
+  "bugs": {
+    "url": "https://github.com/augurone/artikulates-layout/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/augurone/artikulates-layout.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "contentful-management": "^11.53.0"
+  }
+}

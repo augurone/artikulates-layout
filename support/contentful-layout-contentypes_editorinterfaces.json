@@ -1,0 +1,2900 @@
+{
+  "contentTypes": [
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "opacityToken",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:05.989Z",
+        "updatedAt": "2025-06-22T17:49:57.869Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:49:57.869Z",
+        "firstPublishedAt": "2025-06-14T23:58:08.662Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/opacityToken"
+      },
+      "displayField": "value",
+      "name": "Token - Opacity",
+      "description": null,
+      "fields": [
+        {
+          "id": "value",
+          "name": "Value",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "0",
+                "5",
+                "10",
+                "20",
+                "25",
+                "30",
+                "40",
+                "50",
+                "60",
+                "70",
+                "75",
+                "80",
+                "90",
+                "95",
+                "100"
+              ]
+            },
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "layoutPosition",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.000Z",
+        "updatedAt": "2025-09-06T22:18:46.593Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 9,
+        "publishedAt": "2025-09-06T22:18:46.593Z",
+        "firstPublishedAt": "2025-06-14T23:58:10.338Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 5,
+        "version": 10,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/layoutPosition"
+      },
+      "displayField": "title",
+      "name": "Layout - Position",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "prefix",
+          "name": "Prefix",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "relative",
+                "absolute",
+                "fixed",
+                "sticky",
+                "static",
+                "inset",
+                "inset-x",
+                "inset-y",
+                "top",
+                "right",
+                "bottom",
+                "left",
+                "z"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "negative",
+          "name": "Negative",
+          "type": "Boolean",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "defaultValue": {
+            "en-US": false
+          },
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "measurement",
+          "name": "Measurement",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "measureToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "measureToken",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.007Z",
+        "updatedAt": "2025-06-27T18:53:13.674Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 9,
+        "publishedAt": "2025-06-27T18:53:13.674Z",
+        "firstPublishedAt": "2025-06-14T23:58:09.058Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 5,
+        "version": 10,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/measureToken"
+      },
+      "displayField": "value",
+      "name": "Token - Measurements",
+      "description": null,
+      "fields": [
+        {
+          "id": "value",
+          "name": "Value",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            },
+            {
+              "in": [
+                "container",
+                "full",
+                "fr",
+                "auto",
+                "1/12",
+                "2/12",
+                "3/12",
+                "4/12",
+                "5/12",
+                "6/12",
+                "7/12",
+                "8/12",
+                "9/12",
+                "10/12",
+                "11/12",
+                "min",
+                "max",
+                "0",
+                "px",
+                "0.5",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "8",
+                "10",
+                "12",
+                "16",
+                "20",
+                "24",
+                "28",
+                "32",
+                "36",
+                "40",
+                "44",
+                "48",
+                "52",
+                "56",
+                "60",
+                "64",
+                "68",
+                "72",
+                "76",
+                "80",
+                "88",
+                "84",
+                "96",
+                "screen",
+                "360"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "breakpointToken",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.010Z",
+        "updatedAt": "2025-06-22T17:49:58.999Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 7,
+        "publishedAt": "2025-06-22T17:49:58.999Z",
+        "firstPublishedAt": "2025-06-14T23:58:09.375Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 4,
+        "version": 8,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/breakpointToken"
+      },
+      "displayField": "value",
+      "name": "Token - Breakpoint",
+      "description": null,
+      "fields": [
+        {
+          "id": "value",
+          "name": "Value",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            },
+            {
+              "in": [
+                "default",
+                "xxs",
+                "xs",
+                "md",
+                "lg",
+                "xl",
+                "2xl",
+                "3xl"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "layoutSpacing",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.039Z",
+        "updatedAt": "2025-06-22T17:49:59.702Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:49:59.702Z",
+        "firstPublishedAt": "2025-06-14T23:58:09.875Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/layoutSpacing"
+      },
+      "displayField": "title",
+      "name": "Layout - Spacing",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "prefix",
+          "name": "Prefix",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "m",
+                "mx",
+                "my",
+                "mt",
+                "mr",
+                "mb",
+                "ml",
+                "p",
+                "px",
+                "py",
+                "pt",
+                "pr",
+                "pb",
+                "pl",
+                "gap",
+                "gap-x",
+                "gap-y",
+                "w",
+                "min-w",
+                "max-w",
+                "h",
+                "min-h",
+                "max-h",
+                "basis",
+                "grow",
+                "shrink"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "negative",
+          "name": "Negative",
+          "type": "Boolean",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "defaultValue": {
+            "en-US": false
+          },
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "measurement",
+          "name": "Measurement",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "measureToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "layoutGrid",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.847Z",
+        "updatedAt": "2025-06-22T17:50:00.109Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:50:00.109Z",
+        "firstPublishedAt": "2025-06-14T23:58:10.804Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/layoutGrid"
+      },
+      "displayField": "title",
+      "name": "Layout - Grid",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "prefix",
+          "name": "Prefix",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "grid-cols",
+                "grid-rows",
+                "col-span",
+                "row-span",
+                "auto-cols",
+                "auto-rows",
+                "grid-flow"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "gridColumns",
+          "name": "Grid Columns",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11",
+                "12",
+                "auto",
+                "min",
+                "max",
+                "none"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "flowValue",
+          "name": "Flow Value",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "row",
+                "col",
+                "dense",
+                "row-dense",
+                "col-dense"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "styleBorder",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.875Z",
+        "updatedAt": "2025-06-22T17:50:00.609Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:50:00.609Z",
+        "firstPublishedAt": "2025-06-14T23:58:12.329Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/styleBorder"
+      },
+      "displayField": "title",
+      "name": "Style - Border",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "prefix",
+          "name": "Prefix",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "border",
+                "border-x",
+                "border-y",
+                "border-t",
+                "border-r",
+                "border-b",
+                "border-l",
+                "rounded",
+                "rounded-t",
+                "rounded-r",
+                "rounded-b",
+                "rounded-l",
+                "rounded-tl",
+                "rounded-tr",
+                "rounded-bl",
+                "rounded-br"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "measurement",
+          "name": "Width/Radius",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "measureToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "layoutFlow",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.894Z",
+        "updatedAt": "2025-09-06T21:19:32.671Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 15,
+        "publishedAt": "2025-09-06T21:19:32.671Z",
+        "firstPublishedAt": "2025-06-14T23:58:11.176Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 8,
+        "version": 16,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/layoutFlow"
+      },
+      "displayField": "title",
+      "name": "Layout - Flow",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "display",
+          "name": "Display (block, flex, grid...)",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "block",
+                "inline",
+                "inline-block",
+                "contents",
+                "hidden",
+                "flex",
+                "inline-flex",
+                "grid",
+                "inline-grid"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "containerFlow",
+          "name": "Container Flow (wrap, no-wrap, float-left...)",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "flex-wrap",
+                "flex-nowrap",
+                "flex-col",
+                "flex-row",
+                "flex-col-reverse",
+                "flex-row-reverse",
+                "float-left",
+                "float-right",
+                "float-start",
+                "float-end",
+                "float-none"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "alignPrefix",
+          "name": "Align Prefix",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "items",
+                "justify",
+                "content",
+                "self",
+                "place-items",
+                "place-content",
+                "place-self"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "alignValue",
+          "name": "Align Value",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "start",
+                "center",
+                "end",
+                "between",
+                "around",
+                "evenly",
+                "stretch",
+                "baseline"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "overflowPrefix",
+          "name": "Overflow Prefix",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "overflow",
+                "overflow-x",
+                "overflow-y"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "overflowValue",
+          "name": "Overflow Value",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "visible",
+                "hidden",
+                "clip",
+                "scroll",
+                "auto"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "order",
+          "name": "Order",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9",
+                "10",
+                "11",
+                "12",
+                "first",
+                "last",
+                "none"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "styleBackground",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.903Z",
+        "updatedAt": "2025-06-22T17:50:01.378Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:50:01.378Z",
+        "firstPublishedAt": "2025-06-14T23:58:13.054Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/styleBackground"
+      },
+      "displayField": "title",
+      "name": "Style - Background",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "backgroundPosition",
+          "name": "Background Position",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "bg-bottom",
+                "bg-center",
+                "bg-left",
+                "bg-left-bottom",
+                "bg-left-top",
+                "bg-right",
+                "bg-right-bottom",
+                "bg-right-top"
+              ]
+            }
+          ],
+          "defaultValue": {
+            "en-US": "bg-center"
+          },
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "backgroundRepeat",
+          "name": "Background Repeat",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "bg-repeat",
+                "bg-no-repeat",
+                "bg-repeat-x",
+                "bg-repeat-y"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "backgroundSize",
+          "name": "Background Size",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "bg-auto",
+                "bg-cover",
+                "bg-contain"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "backgroundOrigin",
+          "name": "Background Origin",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "bg-origin-border",
+                "bg-origin-padding",
+                "bg-origin-content"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "backgroundClip",
+          "name": "Background Clip",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "bg-clip-border",
+                "bg-clip-padding",
+                "bg-clip-content",
+                "bg-clip-text"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "backgroundGradient",
+          "name": "Background Gradient",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "bg-none",
+                "bg-gradient-to-t",
+                "bg-gradient-to-tr",
+                "bg-gradient-to-r",
+                "bg-gradient-to-br",
+                "bg-gradient-to-b",
+                "bg-gradient-to-bl",
+                "bg-gradient-to-l",
+                "bg-gradient-to-tl"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "applyGradientColors",
+          "name": "Apply Gradient Colors",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "styleColor"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "asset",
+          "name": "Image (optional)",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Asset"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "styleColor",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.972Z",
+        "updatedAt": "2025-06-27T17:20:37.116Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 7,
+        "publishedAt": "2025-06-27T17:20:37.116Z",
+        "firstPublishedAt": "2025-06-14T23:58:12.684Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 4,
+        "version": 8,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/styleColor"
+      },
+      "displayField": "title",
+      "name": "Style - Color",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "prefix",
+          "name": "Prefix",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "bg",
+                "text",
+                "fill",
+                "decoration",
+                "border",
+                "outline",
+                "shadow",
+                "ring",
+                "accent",
+                "stroke"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "family",
+          "name": "Family",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "white",
+                "black",
+                "slate",
+                "gray",
+                "zinc",
+                "neutral",
+                "stone",
+                "red",
+                "orange",
+                "amber",
+                "yellow",
+                "lime",
+                "green",
+                "emerald",
+                "teal",
+                "cyan",
+                "sky",
+                "blue",
+                "indigo",
+                "violet",
+                "purple",
+                "fuchsia",
+                "pink",
+                "rose"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "shade",
+          "name": "Shade",
+          "type": "Symbol",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "in": [
+                "50",
+                "100",
+                "200",
+                "300",
+                "400",
+                "500",
+                "600",
+                "700",
+                "800",
+                "900"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "opacity",
+          "name": "Opacity",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "opacityToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "layout",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:06.987Z",
+        "updatedAt": "2025-06-22T17:50:02.163Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:50:02.163Z",
+        "firstPublishedAt": "2025-06-14T23:58:11.554Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/layout"
+      },
+      "displayField": "name",
+      "name": "Layout",
+      "description": null,
+      "fields": [
+        {
+          "id": "name",
+          "name": "Name",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "spacing",
+          "name": "Spacing",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "layoutSpacing"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "position",
+          "name": "Position",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "layoutPosition"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "flow",
+          "name": "Flow",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "layoutFlow"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "grid",
+          "name": "Grid",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "layoutGrid"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "border",
+          "name": "Border",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "styleBorder"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "color",
+          "name": "Color",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "styleColor"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "shadow",
+          "name": "Shadow",
+          "type": "Array",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false,
+          "items": {
+            "type": "Link",
+            "validations": [
+              {
+                "linkContentType": [
+                  "styleShadow"
+                ]
+              }
+            ],
+            "linkType": "Entry"
+          }
+        },
+        {
+          "id": "customizationData",
+          "name": "Customization Data",
+          "type": "Object",
+          "localized": false,
+          "required": false,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "styleShadow",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:07.002Z",
+        "updatedAt": "2025-06-22T17:50:02.522Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:50:02.522Z",
+        "firstPublishedAt": "2025-06-14T23:58:11.947Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/styleShadow"
+      },
+      "displayField": "title",
+      "name": "Style - Shadow",
+      "description": null,
+      "fields": [
+        {
+          "id": "title",
+          "name": "Title",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "unique": true
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        },
+        {
+          "id": "breakpoint",
+          "name": "Breakpoint",
+          "type": "Link",
+          "localized": false,
+          "required": false,
+          "validations": [
+            {
+              "linkContentType": [
+                "breakpointToken"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false,
+          "linkType": "Entry"
+        },
+        {
+          "id": "value",
+          "name": "Shadow",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+            {
+              "in": [
+                "sm",
+                "md",
+                "lg",
+                "xl",
+                "2xl",
+                "inner",
+                "none"
+              ]
+            }
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    },
+    {
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "8g9vc93je04m"
+          }
+        },
+        "id": "person",
+        "type": "ContentType",
+        "createdAt": "2025-06-14T23:58:07.835Z",
+        "updatedAt": "2025-06-22T17:50:02.917Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 5,
+        "publishedAt": "2025-06-22T17:50:02.917Z",
+        "firstPublishedAt": "2025-06-14T23:58:14.484Z",
+        "createdBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "updatedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "publishedCounter": 3,
+        "version": 6,
+        "publishedBy": {
+          "sys": {
+            "type": "Link",
+            "linkType": "User",
+            "id": "69tH2XbtNYs4Xbvwdhhs0a"
+          }
+        },
+        "urn": "crn:contentful:::content:spaces/8g9vc93je04m/environments/master/content_types/person"
+      },
+      "displayField": "name",
+      "name": "Person",
+      "description": "Learders, authors, artists...",
+      "fields": [
+        {
+          "id": "name",
+          "name": "Name",
+          "type": "Symbol",
+          "localized": false,
+          "required": true,
+          "validations": [
+          ],
+          "disabled": false,
+          "omitted": false
+        }
+      ]
+    }
+  ],
+  "editorInterfaces": [
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:08.767Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:05.882Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "opacityToken",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "value",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 9,
+        "createdAt": "2025-06-14T23:58:10.574Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-09-06T22:18:46.697Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "layoutPosition",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "prefix",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "negative",
+          "widgetId": "boolean",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "measurement",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 10,
+        "createdAt": "2025-06-14T23:58:09.163Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-27T18:53:14.333Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "measureToken",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "value",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 8,
+        "createdAt": "2025-06-14T23:58:09.569Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:05.874Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "breakpointToken",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "value",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:10.109Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:05.869Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "layoutSpacing",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "prefix",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "negative",
+          "widgetId": "boolean",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "measurement",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:10.963Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:06.887Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "layoutGrid",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "prefix",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "gridColumns",
+          "settings": {
+            "helpText": "Number of columns in grid, to span...."
+          },
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "flowValue",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:12.481Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:06.886Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "styleBorder",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "prefix",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "measurement",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 16,
+        "createdAt": "2025-06-14T23:58:11.340Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-09-06T21:19:33.236Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "layoutFlow",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "display",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "containerFlow",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "alignPrefix",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "alignValue",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "overflowPrefix",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "overflowValue",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "order",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:13.220Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:06.899Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "styleBackground",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "backgroundPosition",
+          "settings": {
+            "helpText": "Define the focal point of the background image. "
+          },
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "backgroundRepeat",
+          "settings": {
+            "helpText": "Background image repeat settings. Repeat is default, but you'll probably want no-repeat"
+          },
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "backgroundSize",
+          "settings": {
+            "helpText": "Background Size: Auto is default, does not need to be set unless overriding a responsive setting. "
+          },
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "backgroundOrigin",
+          "settings": {
+            "helpText": "Origin-Padding is the default behaviour. Origin-Border will tuck the image under the border. Origin-Content respects padding rules. "
+          },
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "backgroundClip",
+          "settings": {
+            "helpText": "For the most part the same as origin, but the bg-clip-text option is pretty exciting. https://tailwindcss.com/docs/background-clip"
+          },
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "backgroundGradient",
+          "settings": {
+            "helpText": "Set direction of background gradient. "
+          },
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "applyGradientColors",
+          "settings": {
+            "helpText": "Configure \"from\" and \"to\" colors",
+            "bulkEditing": false,
+            "showLinkEntityAction": true,
+            "showCreateEntityAction": true
+          },
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "asset",
+          "widgetId": "assetLinkEditor",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 8,
+        "createdAt": "2025-06-14T23:58:12.846Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-27T17:20:37.635Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "styleColor",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "prefix",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "family",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "shade",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "opacity",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:11.727Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:06.890Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "layout",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "name",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "spacing",
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "position",
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "flow",
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "grid",
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "border",
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "color",
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "shadow",
+          "widgetId": "entryLinksEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "customizationData",
+          "widgetId": "objectEditor",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:12.102Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:07.896Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "styleShadow",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "title",
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "breakpoint",
+          "widgetId": "entryLinkEditor",
+          "widgetNamespace": "builtin"
+        },
+        {
+          "fieldId": "value",
+          "widgetId": "dropdown",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    },
+    {
+      "sys": {
+        "id": "default",
+        "type": "EditorInterface",
+        "space": {
+          "sys": {
+            "id": "8g9vc93je04m",
+            "type": "Link",
+            "linkType": "Space"
+          }
+        },
+        "version": 6,
+        "createdAt": "2025-06-14T23:58:14.586Z",
+        "createdBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "updatedAt": "2025-06-22T17:50:07.878Z",
+        "updatedBy": {
+          "sys": {
+            "id": "69tH2XbtNYs4Xbvwdhhs0a",
+            "type": "Link",
+            "linkType": "User"
+          }
+        },
+        "contentType": {
+          "sys": {
+            "id": "person",
+            "type": "Link",
+            "linkType": "ContentType"
+          }
+        },
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        }
+      },
+      "controls": [
+        {
+          "fieldId": "name",
+          "settings": {
+            "helpText": "Person’s full name"
+          },
+          "widgetId": "singleLine",
+          "widgetNamespace": "builtin"
+        }
+      ]
+    }
+  ]
+}
